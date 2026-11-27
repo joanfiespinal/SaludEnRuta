@@ -117,6 +117,6 @@ Son credenciales académicas de demostración. En producción deben sustituirse 
 
 - Repositorio: https://github.com/joanfiespinal/SaludEnRuta
 - Aplicación desplegada: https://joanfiespinal.github.io/SaludEnRuta/
-- API desplegada: **pendiente de colocar el enlace de publicación**.
+- API desplegada: https://saludenruta.onrender.com
 
 
