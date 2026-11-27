@@ -115,8 +115,8 @@ Son credenciales académicas de demostración. En producción deben sustituirse 
 
 ## Enlaces de entrega
 
-- Repositorio: **pendiente de colocar el enlace del repositorio del equipo**.
+- Repositorio: https://github.com/joanfiespinal/SaludEnRuta
 - Aplicación desplegada: https://joanfiespinal.github.io/SaludEnRuta/
 - API desplegada: **pendiente de colocar el enlace de publicación**.
 
-Estos tres valores deben completarse después de publicar. No se inventaron enlaces que aún no han sido confirmados.
+
