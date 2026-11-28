@@ -7,6 +7,7 @@ import DetalleEstablecimiento from './components/DetalleEstablecimiento.jsx'
 import FormularioEstablecimiento from './components/FormularioEstablecimiento.jsx'
 import Mensaje from './components/Mensaje.jsx'
 import FormularioEdicion from './components/FormularioEdicion.jsx'
+import PanelCitas from './components/PanelCitas.jsx'
 
 const FILTROS_VACIOS = { provincia: '', servicio: '' }
 
@@ -108,6 +109,7 @@ export default function App() {
 
         {formularioAbierto && <FormularioEstablecimiento servicios={servicios} onCreado={alCrear} />}
         {editando && <FormularioEdicion establecimiento={editando} onGuardado={alActualizar} onCancelar={() => setEditando(null)} />}
+        {usuario && <PanelCitas establecimientos={establecimientos} servicios={servicios} />}
 
         <p className="aviso" role="status" aria-live="polite">{aviso}</p>
 

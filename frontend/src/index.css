@@ -104,6 +104,9 @@ thead th { background: var(--verde-claro); }
 .servicios { padding-left: 1.2rem; }
 .servicios li { margin-bottom: .5rem; }
 .requisitos { color: var(--suave); }
+.subtexto { margin: -.4rem 0 .6rem; color: var(--suave); }
+.tabla-responsive { overflow-x: auto; }
+.tabla-responsive table { min-width: 760px; }
 
 .pie { margin-top: 2rem; padding: 1rem 0; border-top: 1px solid var(--borde); color: var(--suave); font-size: .9rem; }
 

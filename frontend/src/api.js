@@ -61,4 +61,6 @@ export const iniciarSesion = (credenciales) =>
 export const crearCita = (datos) =>
   pedir('/api/citas', { method: 'POST', body: JSON.stringify(datos) })
 
+export const listarCitas = () => pedir('/api/citas')
+
 export const listarHistorial = () => pedir('/api/historial')
