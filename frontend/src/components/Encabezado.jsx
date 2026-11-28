@@ -6,7 +6,12 @@ export default function Encabezado({ formularioAbierto, onAlternarFormulario, us
       <div className="contenedor encabezado-interno">
         <div className="marca">
           <span className="logo-fondo">
-            <img src="/logo-saludenruta.svg" alt="" width="48" height="48" />
+            <img
+  src={`${import.meta.env.BASE_URL}logo-saludenruta.svg`}
+  alt="Logo SaludEnRuta"
+  width="48"
+  height="48"
+/>
           </span>
           <div>
             <h1>SaludEnRuta</h1>
